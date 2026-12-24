@@ -1,0 +1,10 @@
+﻿orders.csv
+customers.csv
+experiment_assignment.csv
+riders.csv
+stores.csv
+cost_rider_by_hour.csv
+cleaned/
+*.zip
+__pycache__/
+.ipynb_checkpoints/

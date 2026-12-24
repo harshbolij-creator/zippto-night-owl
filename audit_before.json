@@ -1,0 +1,142 @@
+{
+  "cost_rider_by_hour.csv": {
+    "rows": 24,
+    "columns": [
+      "hour",
+      "rider_cost_per_order"
+    ],
+    "null_counts": {},
+    "exact_duplicate_rows": 0,
+    "distinct_rider_cost_per_order": 3,
+    "dup_rider_cost_per_order": 21,
+    "suspected_test_rows": {},
+    "timestamps": {}
+  },
+  "customers.csv": {
+    "rows": 42000,
+    "columns": [
+      "customer_id",
+      "city",
+      "signup_date"
+    ],
+    "null_counts": {},
+    "exact_duplicate_rows": 0,
+    "value_counts_city": {
+      "Bengaluru": 14374,
+      "Mumbai": 12641,
+      "Gurugram": 7527,
+      "Hyderabad": 7458
+    },
+    "suspected_test_rows": {},
+    "timestamps": {
+      "signup_date": {
+        "min": "2025-06-30 00:00:00",
+        "max": "2026-08-03 00:00:00",
+        "utc_marker_rows": 0,
+        "ist_marker_rows": 0,
+        "unparsed_rows": 0
+      }
+    }
+  },
+  "experiment_assignment.csv": {
+    "rows": 42000,
+    "columns": [
+      "customer_id",
+      "experiment_group",
+      "assigned_at"
+    ],
+    "null_counts": {},
+    "exact_duplicate_rows": 0,
+    "suspected_test_rows": {},
+    "timestamps": {}
+  },
+  "orders.csv": {
+    "rows": 340249,
+    "columns": [
+      "order_id",
+      "customer_id",
+      "store_id",
+      "rider_id",
+      "city",
+      "created_at",
+      "source_system",
+      "status",
+      "gmv",
+      "discount",
+      "delivery_fee",
+      "promo_code",
+      "promised_minutes",
+      "delivered_minutes",
+      "is_test"
+    ],
+    "null_counts": {
+      "promo_code": 280899,
+      "delivered_minutes": 18921
+    },
+    "exact_duplicate_rows": 1133,
+    "distinct_order_id": 336547,
+    "dup_order_id": 3702,
+    "value_counts_city": {
+      "Bengaluru": 80300,
+      "Mumbai": 72839,
+      "Gurugram": 42640,
+      "Hyderabad": 42111,
+      "Bombay": 15687,
+      "mumbai": 15577,
+      "bengaluru ": 11624,
+      "Bangalore": 11578,
+      "BLR": 11501,
+      "Gurgaon": 9228,
+      "gurugram": 9088,
+      "hyderabad ": 9041,
+      "Hyd": 9035
+    },
+    "negative_gmv": 10128,
+    "zero_gmv": 0,
+    "suspected_test_rows": {},
+    "timestamps": {
+      "created_at": {
+        "min": "2026-08-03 00:30:34+00:00",
+        "max": "2026-11-22 23:33:47+00:00",
+        "utc_marker_rows": 102224,
+        "ist_marker_rows": 0,
+        "unparsed_rows": 238025
+      }
+    }
+  },
+  "riders.csv": {
+    "rows": 240,
+    "columns": [
+      "rider_id",
+      "city"
+    ],
+    "null_counts": {},
+    "exact_duplicate_rows": 0,
+    "value_counts_city": {
+      "Bengaluru": 60,
+      "Mumbai": 60,
+      "Gurugram": 60,
+      "Hyderabad": 60
+    },
+    "suspected_test_rows": {},
+    "timestamps": {}
+  },
+  "stores.csv": {
+    "rows": 28,
+    "columns": [
+      "store_id",
+      "city",
+      "night_enabled"
+    ],
+    "null_counts": {},
+    "exact_duplicate_rows": 0,
+    "value_counts_city": {
+      "Bengaluru": 7,
+      "Mumbai": 7,
+      "Gurugram": 7,
+      "Hyderabad": 7
+    },
+    "suspected_test_rows": {},
+    "timestamps": {}
+  }
+}

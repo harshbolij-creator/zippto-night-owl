@@ -1,0 +1,6 @@
+{
+ "gross_margin_on_goods": 0.22,
+ "packaging_cost_per_order": 7.0,
+ "night_store_cost_per_store_per_night_inr": 2300.0,
+ "notes": "Net revenue = 22% of (GMV - discount) + delivery fee. Night store cost applies to night-enabled stores for every night (00:00-04:00 IST) since launch, spread over that store-night's orders."
+}
