@@ -1,0 +1,13 @@
+question,metric,answer,query
+Q1,Delivered orders after cleaning (16w),316981,SELECT COUNT(*) FROM orders_delivered_clean;
+Q2,Net GMV by city since launch (ranked),"{'Bengaluru': 22646063.65, 'Mumbai': 17387869.0, 'Hyderabad': 11725218.28, 'Gurugram': 8446990.88, 'Bombay': 3173835.89, 'Gurgaon': 1783019.53, 'gurugram': 1764753.4}",SUM(gmv) - ABS(SUM(refund_gmv)) GROUP BY city_clean ORDER BY 2 DESC;
+Q3,Night order share since launch (%),27.97,AVG(CASE WHEN is_night THEN 1.0 ELSE 0.0 END)*100;
+Q4,AOV night vs day,"{'False': 552.45, 'True': 574.66}",AVG(gmv) GROUP BY is_night;
+Q5,On-time % night vs day,"{'False': 69.85, 'True': 66.04}",AVG(delivered_minutes <= promised_minutes)*100 GROUP BY is_night;
+Q6,Contribution margin/order night vs day,"{'False': 89.87, 'True': 73.86}",AVG(contribution_margin) GROUP BY is_night;
+Q7,Most negative night margin city,Bengaluru,AVG(contribution_margin) WHERE is_night GROUP BY city_clean ORDER BY 2 ASC LIMIT 1;
+Q8,Night repeat rate (% >=2 orders),41.4,AVG(CASE WHEN cnt >= 2 THEN 1.0 ELSE 0.0 END)*100;
+Q9,Refund rate (% GMV) night vs day,"{'night': np.float64(1.17), 'day': np.float64(2.3)}",refund_gmv / order_gmv * 100 GROUP BY is_night;
+Q10,Duplicate order rows removed,3702,See m1_cleaning_log.json;
+Q11,Raw rows with UTC timestamps,102224,See m1_cleaning_log.json;
+Q12,Experiment night orders/user & % lift,"{'free_delivery': 0.8167, 'control': 0.8113, 'lift_pct': 0.67}",AVG(night_orders) GROUP BY experiment_group;
